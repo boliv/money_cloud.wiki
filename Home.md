@@ -7,8 +7,12 @@
 * Get details of winning prizes
 * **Note:** the winnings only show up 2 hrs after the drawing
 
-## 10-12-16
-* Get the other two games
+## 10-18-16
+* Set up server (node, mongo)
+* Task manager (gulp)
 
 ## Future Roadmap TBD
-* Set up server (node, mongo)
+* Get the other two games
+* Get the router up and running
+* Build API methods
+* Handle request Json token
