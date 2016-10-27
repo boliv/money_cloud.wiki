@@ -11,6 +11,9 @@
 * Set up server (node, mongo)
 * Task manager (gulp)
 
+## 10-26-16
+* Tried to set up node with heroku but was not successful. Not making it rain today.
+
 ## Future Roadmap TBD
 * Get the other two games
 * Get the router up and running
