@@ -14,6 +14,9 @@
 ## 10-26-16
 * Tried to set up node with heroku but was not successful. Not making it rain today.
 
+## 10-27-16
+* Making them dollars holla! https://raingreens.herokuapp.com/ is up in business.
+
 ## Future Roadmap TBD
 * Get the other two games
 * Get the router up and running
