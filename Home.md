@@ -17,6 +17,9 @@
 ## 10-27-16
 * Making them dollars holla! https://raingreens.herokuapp.com/ is up in business.
 
+## 11-01-16
+* refactoring data schema and testing cron job
+
 ## Future Roadmap TBD
 * Get the other two games
 * Get the router up and running
